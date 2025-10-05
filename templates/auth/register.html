@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <fieldset >
+            <legend>Registro, Datos Personales</legend>
+        <div class="camp">
+            <label for="username">Nombre Completo:</label>
+            <input type="text" id="username" name="username">
+        </div>
+        <div class="camp">
+            <label for="ci">C.I:</label>
+            <input type="text" id="ci" name="ci">
+        </div>
+        <div class="camp">
+            <label for="cellphone">Numero de telefono:</label>
+            <input type="text" id="cellphone" name="cellphone">
+        </div>
+        <div class="camp">
+            <label for="password">Contraseña:</label>
+            <input type="password" id="password" name="password">
+        </div>
+
+    </fieldset>
+    <fieldset>
+            <legend>Datos biometricos</legend>
+            <button class="btn_face" type="submit">Registrar Reconocimiento facial</button>
+            <input type="file" id="biometric_data" name="biometric_data" accept="image/*">
+    </fieldset>
+    <fieldset>
+        <legend>Huella dactilar</legend>
+        <button class="btn_face" type="submit">Registrar Huella dactilar</button>
+        <input type="file" id="fingerprint_data" name="fingerprint_data" accept="image/*">
+    </fieldset>
+    </form>
+</body>
+</html>

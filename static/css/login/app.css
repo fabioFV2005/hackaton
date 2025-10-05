@@ -1,0 +1,41 @@
+:root{
+    --chateau-green: #46bc67;
+    --Bitter-lemon: #d6dd08;
+    --Conifer:#bbe763;
+    --Jungle-green:#31a778;
+    --Wattle: #d8cc46;
+    --Candle-light:#f9e71f;
+    --Mimossa: #f2fcca;
+    --Corn-field:#faf9cd;
+    --Mantis: #53c15a;
+        --Casal:#305d75;
+}
+body{
+    background-color: var(--Corn-field);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;   
+}
+.container{
+    background-color: var(--Conifer);
+  padding: 15px;
+    border-radius: 5px ;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.logo{
+    width: 400px;
+    height: auto;
+
+}
+.form{
+    margin: 0 auto;   
+    color: white;
+
+}
